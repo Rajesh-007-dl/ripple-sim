@@ -1,8 +1,7 @@
 # RippleSim — Agent-Based Scenario Simulation Case Study
 
 > **Sanitized Public Case Study**  
-> This repository documents the system architecture, evaluation methodology, and sanitized findings template for **RippleSim**, an agent-based simulation and scenario intelligence platform developed during an internship.  
-> **No proprietary source code, internal prompts, credentials, client documents, or raw scenario datasets are included.**
+> This repository documents the system architecture, evaluation methodology, and sanitized findings template for **RippleSim**, an agent-based simulation and scenario intelligence platform .  
 
 ---
 
