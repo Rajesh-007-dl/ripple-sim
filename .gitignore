@@ -1,0 +1,23 @@
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Environment and local secrets
+.env
+.env.*
+*.pem
+*.key
+
+# OS and editor artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Keep raw or non-sanitized data out of the public repo
+*.raw.*
+*.private.*
+private/
+raw_data/

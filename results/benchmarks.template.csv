@@ -1,0 +1,5 @@
+run_group,scenario_category,variant,num_runs,generator_tier,judge_tier,correctness_mean,correctness_std,relevancy_mean,relevancy_std,faithfulness_mean,faithfulness_std,relative_cost_index,avg_latency_sec,completion_rate_pct,notes
+example_baseline,SC-TRADE,B0-single-shot,,,,,,,,,,1.0,,,Baseline anchor - populate with sanitized aggregate values
+example_rag,SC-TRADE,B1-standard-rag,,,,,,,,,,,,,Static retrieval baseline - populate with sanitized aggregate values
+example_v1,SC-TRADE,V1-single-platform,,,,,,,,,,,,,Single-platform ablation - populate with sanitized aggregate values
+example_v2,SC-TRADE,V2-full-ripplesim,,,,,,,,,,,,,Full pipeline - populate with sanitized aggregate values
